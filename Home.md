@@ -10,17 +10,17 @@ Direttiva:
 Annullare i valori di defoult delle caselle di testo durante il run time, ossia settare a > null la proprietà text inserendo le opportune istruzioni **jTextField.setText(null)** nel costruttore della **Classe NewJFrame**.
 Suggerimento
 
-` public NewJFrame() {`
+` public NewJFrame() {
 
-        `initComponents();`
+        initComponents();
 
-        `jTextField1.setText(null);`
+        jTextField1.setText(null);
 
-        `jTextField2.setText(null);`
+        jTextField2.setText(null);
 
-        `jTextField3.setText(null);`
+        jTextField3.setText(null);
 
-    `}`
+    }`
 
 ***
 
