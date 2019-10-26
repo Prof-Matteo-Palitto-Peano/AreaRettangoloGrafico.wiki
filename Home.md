@@ -3,22 +3,6 @@ Utilizzando l’IDE Netbeans implementare una Finestra della Classe NewJFrame co
 due Bottoni (Classe Button), tre caselle di testo (Classe TextField)  e tre etichette (Label) come mostrato in figura:
 
 ![image](https://user-images.githubusercontent.com/56297329/67616393-5b673d80-f7d8-11e9-9ac4-eacab9b26230.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Il programma dovrà leggere la base e l’altezza di un rettangolo e calcolarne l’area.
 --- 
 Direttiva:
@@ -34,26 +18,19 @@ Suggerimento
     `}`
 --- 
 
-Direttiva:
+## Direttiva:
 Settare in fase di costruzione la proprietà text dei pulsanti (scrivendo Calcola e Cancella) e delle etichette (scrivendo base, altezza e area).
 Suggerimento:
 agire nella sezione “palette” dell’IDE
 --- 
 
-Direttiva:
+## Direttiva:
 Settare a 100pt la dimensione orizzontale (proprietà Horizontal Size) delle tre caselle di testo.
 Suggerimento:
 agire nella sezione “palette” dell’IDE
 --- 
 
-
-
-
-
-
-
-
-Ulteriori suggerimenti:
+## Ulteriori suggerimenti:
  private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {                                         
         //dichiarazione delle tre variabili double
         double base, altezza, area; 
