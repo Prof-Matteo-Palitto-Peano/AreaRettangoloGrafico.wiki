@@ -2,6 +2,7 @@
 Utilizzando l’IDE Netbeans implementare una Finestra della Classe NewJFrame contenente:
 due Bottoni (Classe Button), tre caselle di testo (Classe TextField)  e tre etichette (Label) come mostrato in figura:
 
+![image](https://user-images.githubusercontent.com/56297329/67616393-5b673d80-f7d8-11e9-9ac4-eacab9b26230.png)
 
 
 
