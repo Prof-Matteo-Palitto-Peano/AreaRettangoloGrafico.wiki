@@ -11,10 +11,15 @@ Annullare i valori di defoult delle caselle di testo durante il run time, ossia 
 Suggerimento
 
 ` public NewJFrame() {`
+
         `initComponents();`
+
         `jTextField1.setText(null);`
+
         `jTextField2.setText(null);`
+
         `jTextField3.setText(null);`
+
     `}`
 
 ***
