@@ -6,8 +6,7 @@ due Bottoni (Classe Button), tre caselle di testo (Classe TextField)  e tre etic
 Il programma dovrà leggere la base e l’altezza di un rettangolo e calcolarne l’area.
 --- 
 Direttiva:
-Annullare i valori di defoult delle caselle di testo durante il run time, ossia settare a “null” la proprietà text inserendo le opportune istruzioni “ jTextField.setText(null)”  nel costruttore della Classe NewJFrame.
-
+Annullare i valori di defoult delle caselle di testo durante il run time, ossia settare a >null la proprietà text inserendo le opportune istruzioni >jTextField.setText(null)   nel costruttore della Classe NewJFrame.
 Suggerimento
 
 ` public NewJFrame() {`
